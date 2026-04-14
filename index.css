@@ -1,0 +1,514 @@
+/* Reset default browser styles and apply global settings */
+* {
+  box-sizing: border-box; /* Includes padding and border in element width/height */
+  margin: 0; /* Removes default margin */
+  padding: 0; /* Removes default padding */
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif; /* Sets a modern system font stack */
+  transition: all 300ms ease-in-out; /* Smooth transition for all properties */
+}
+
+html {
+  overflow-x: hidden; /* Prevent horizontal scrolling */
+}
+
+body {
+  background-color: #000; /* Black background */
+  color: #fff; /* White text */
+}
+
+section {
+  width: 100%; /* Full width */
+  display: flex !important; /* Forces flex layout */
+}
+
+/* Header positioned on top of hero */
+header {
+  position: absolute; /* Positioned relative to page */
+  top: 0;
+  left: 0;
+  width: 100%; /* Full width */
+}
+
+/* Navigation bar */
+nav {
+  display: flex; /* Flex layout */
+  justify-content: space-between; /* Space between logo and button */
+  align-items: center; /* Vertical alignment */
+  padding: 16px; /* Inner spacing */
+  position: relative;
+  z-index: 20; /* Keeps nav above overlay */
+  max-width: 1144px !important; /* Max width container */
+  margin: 0px auto; /* Center horizontally */
+}
+
+/* Netflix logo styling */
+.default-ltr-iqcdef-cache-17hp4kx {
+  fill: #ff0000; /* Red color */
+  height: 40px !important;
+  width: 148px !important;
+}
+
+/* Navigation button */
+.nav-btn {
+  padding: 8px 14px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 4px;
+  border: none;
+  background-color: #ff0000;
+  color: white;
+  cursor: pointer; /* Pointer cursor on hover */
+}
+
+.nav-btn:hover {
+  background-color: #da0000; /* Darker red on hover */
+}
+
+/* Hero section */
+.hero-cont {
+  background: url("https://assets.nflxext.com/ffe/siteui/vlv3/6a77b075-d304-4342-a055-c9e435c98b6f/web/NG-en-20260406-TRIFECTA-perspective_f62f73a8-88e6-4eaa-a783-3bda239dcf8a_large.jpg");
+  background-size: cover; /* Covers entire container */
+  height: 100vh; /* Full viewport height */
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Center vertically */
+  align-items: center; /* Center horizontally */
+  text-align: center;
+  padding: 0 20px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Dark overlay on hero */
+.hero-cont::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.75); /* Semi-transparent black */
+  z-index: 10;
+}
+
+/* Hero content container */
+.hero-content {
+  position: relative;
+  z-index: 20; /* Above overlay */
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  max-width: 588px;
+  width: 100%;
+  gap: 4px;
+}
+
+.hero-content h1 {
+  font-size: 56px; /* Large heading */
+}
+
+.hero-content strong {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 16px;
+}
+
+/* Hero form */
+.hero-content form {
+  margin-top: 16px;
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap; /* Wrap on smaller screens */
+  height: 56px;
+}
+
+/* Input field */
+.hero-content form input {
+  padding: 16px 14px;
+  border: 1px solid #ffffff92;
+  background-color: #ffffff10; /* Transparent white */
+  border-radius: 4px;
+  outline: none;
+  color: white;
+  flex: 1; /* Takes available space */
+  height: 100%;
+}
+
+.hero-content form input:focus {
+  outline: 2px solid white;
+  outline-offset: 2px; /* Space between border and outline */
+}
+
+.hero-content form input::placeholder {
+  color: #ffffff92;
+  font-size: 16px;
+}
+
+/* Submit button */
+.hero-content form button {
+  padding: 0 26px;
+  height: 100%;
+  font-size: 24px;
+  font-weight: 500;
+  border-radius: 4px;
+  border: none;
+  background-color: #ff0000;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hero-content form button:hover {
+  background-color: #da0000;
+}
+
+/* Trending section */
+.trending-wrapper {
+  position: relative;
+}
+
+/* Decorative curved background */
+.trending-wrapper::before {
+  content: "";
+  position: absolute;
+  top: -110px;
+  left: -5%;
+  width: 110%;
+  height: 160px;
+  border-radius: 100%;
+  border-top: 3px solid #ff0000;
+  background: radial-gradient(circle at 50% -50rem, #104ca0, black 80%);
+  z-index: 15;
+}
+
+.trending {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  max-width: 1144px !important;
+  margin: 0px auto;
+  padding: 0px 16px;
+  padding-bottom: 3rem;
+  position: relative;
+  z-index: 20;
+}
+
+.trending h2 {
+  font-size: 24px;
+}
+
+/* Movie cards */
+.movie-card {
+  position: relative;
+  width: 180px;
+  height: 252px;
+  border-radius: 8px;
+  background: blue;
+  flex-shrink: 0; /* Prevent shrinking */
+  cursor: pointer;
+}
+
+.movie-card:hover {
+  scale: 1.06; /* Slight zoom effect */
+}
+
+/* Ranking number */
+.movie-card .rank {
+  position: absolute;
+  bottom: 10px;
+  left: -16px;
+  font-size: 6rem;
+  font-weight: 900;
+  color: #000;
+  text-shadow: 10px 10px 10px rgba(0, 0, 0, 0.293);
+  -webkit-text-stroke: 1px white; /* Outline effect */
+}
+
+/* Horizontal scroll container */
+.swiper {
+  overflow-x: scroll; /* Horizontal scroll */
+  scroll-behavior: smooth;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  display: flex;
+  width: 100%;
+  gap: 2.8rem;
+  justify-content: space-between;
+  position: relative;
+  padding-left: 14px;
+}
+
+.swiper::-webkit-scrollbar {
+  display: none; /* Hide scrollbar */
+}
+
+/* Reasons section */
+.reasons {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  max-width: 1144px !important;
+  margin: 0px auto;
+  padding: 0px 16px;
+}
+
+.reason-card-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 columns */
+  gap: 10px;
+}
+
+.reasons h2 {
+  font-size: 24px;
+}
+
+/* Individual reason card */
+.reasons .reason-card {
+  border-radius: 16px;
+  padding: 16px;
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+  flex: 1;
+  background: linear-gradient(149deg, #192247 0%, #210e17 99.08%);
+}
+
+.reason-card h3 {
+  font-size: 24px;
+}
+
+.reason-card p {
+  font-size: 16px;
+  margin-bottom: 2rem;
+  color: #ffffffb3;
+}
+
+/* Align icon at bottom right */
+.reason-card div {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  margin-top: auto;
+}
+
+/* FAQ section */
+.faq {
+  max-width: 1144px !important;
+  margin: 0px auto;
+  padding: 4rem 16px;
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
+}
+
+.faq h2 {
+  font-size: 24px;
+}
+
+.question-list {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+  flex-direction: column;
+}
+
+/* Hover effect */
+.question:hover {
+  background: #3b3b3b !important;
+}
+
+.faq .question-list .question {
+  display: flex;
+  background-color: #2d2d2d;
+  width: 100%;
+  flex-direction: column;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.question p {
+  font-size: 24px;
+  width: 100% !important;
+  text-align: justify;
+  padding: 24px;
+  border-top: 1px solid black;
+}
+
+/* Summary (clickable FAQ header) */
+summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  width: 100%;
+  list-style: none;
+  padding: 24px;
+}
+
+/* Rotate icon when open */
+.icon {
+  transition: transform 0.3s ease;
+}
+
+details[open] .icon {
+  transform: rotate(45deg);
+}
+
+/* Subscription section */
+.subscribe {
+  max-width: 783px;
+  display: flex;
+  gap: 8px;
+  flex-direction: column;
+  align-items: center;
+  margin: 0px auto;
+  padding: 4rem 16px;
+}
+
+.subscribe p {
+  font-size: 16px;
+}
+
+.subscribe form {
+  margin-top: 16px;
+  display: flex;
+  width: 100%;
+  gap: 8px;
+  flex-wrap: wrap;
+  height: 56px;
+}
+
+.subscribe form input {
+  padding: 16px 14px;
+  border: 1px solid #ffffff92;
+  background-color: #ffffff10;
+  border-radius: 4px;
+  color: white;
+  flex: 1;
+  height: 100%;
+}
+
+.subscribe form button {
+  padding: 11px 26px;
+  height: 100%;
+  font-size: 24px;
+  border-radius: 4px;
+  border: none;
+  background-color: #ff0000;
+  color: white;
+  cursor: pointer;
+}
+
+.subscribe form button:hover {
+  background-color: #da0000;
+}
+
+/* Footer */
+footer {
+  max-width: 1144px !important;
+  margin: 0px auto;
+  padding: 4rem 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+footer a {
+  color: #ffffffb3;
+  text-decoration: underline;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+footer div ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+footer li {
+  list-style: none;
+}
+
+footer select {
+  background: #000;
+  color: white;
+  border: 1px solid white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin-top: 2rem;
+  width: fit-content;
+}
+
+footer h6,
+footer p {
+  font-size: 14px;
+  color: #ffffffb3;
+  margin-top: 2rem;
+}
+
+/* Responsive styles */
+@media screen and (max-width: 800px) {
+  .hero-content h1 {
+    font-size: 32px; /* Smaller heading */
+  }
+
+  .hero-content strong {
+    font-size: 16px;
+  }
+
+  .reason-card-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 columns */
+  }
+
+  .question {
+    font-size: 18px;
+  }
+
+  .trending-wrapper::before {
+    background: radial-gradient(circle at 50% -10rem, #104ca0, black 80%);
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .reason-card-grid {
+    grid-template-columns: repeat(1, 1fr); /* 1 column */
+  }
+
+  .footer-links {
+    flex-direction: column; /* Stack footer links */
+  }
+
+  .trending-wrapper::before {
+    height: 100px;
+    top: -70px;
+  }
+}
