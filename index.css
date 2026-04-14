@@ -18,8 +18,8 @@
   transition: all 300ms ease-in-out; /* Smooth transition for all properties */
 }
 
-html {
-  overflow-x: hidden !important; /* Prevent horizontal scrolling */
+html{
+    overflow-x: hidden;
 }
 
 body {
@@ -218,6 +218,7 @@ nav {
 
 .trending h2 {
   font-size: 24px;
+  text-transform: capitalize;
 }
 
 /* Movie cards */
@@ -283,6 +284,8 @@ nav {
 
 .reasons h2 {
   font-size: 24px;
+  text-transform: capitalize;
+
 }
 
 /* Individual reason card */
@@ -327,6 +330,8 @@ nav {
 
 .faq h2 {
   font-size: 24px;
+  text-transform: capitalize;
+
 }
 
 .question-list {
